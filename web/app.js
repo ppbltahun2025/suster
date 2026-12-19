@@ -83,7 +83,7 @@ async function login(message) {
       h('p', null, 'Foto lapangan dengan lokasi dan tag, tersimpan di Google Drive dan tercatat di spreadsheet kegiatan Anda.')),
     h('div', { class: 'form' }, h('h2', null, 'Masuk'), message ? note(message, 'warn') : null,
       h('p', null, 'Gunakan akun Google yang didaftarkan admin kegiatan.'), slot,
-      h('ul', { class: 'small' }, h('li', null, 'Login hanya membaca nama, email, dan foto profil.'), h('li', null, 'Login tidak memberi SUSTER akses ke Drive atau spreadsheet Anda.')))));
+      h('ul', { class: 'small' }, h('li', null, 'Login hanya membaca nama, email, dan foto profil.'), h('li', null, 'Login tidak memberi SUSTER akses ke Drive atau spreadsheet Anda.'), h('li', null, h('a', { href: 'privasi.html' }, 'Kebijakan privasi'))))));
 
   if (location.hostname === 'localhost') {
     const email = h('input', { type: 'email', required: true, value: 'admin@suster.test' });
