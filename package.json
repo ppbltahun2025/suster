@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test test/backend.test.mjs",
     "dev": "node test/dev-server.mjs",
     "configure": "node scripts/configure.mjs"
   }
