@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="SUSTER" android:icon="@mipmap/ic_launcher" android:theme="@style/Launch" android:allowBackup="false">
+        <meta-data android:name="asset_statements" android:resource="@string/asset_statements" />
+        <!-- Trusted Web Activity: SUSTER berjalan di mesin Chrome, jadi login Google, kamera, dan GPS sama dengan versi web. -->
+        <activity android:name="com.google.androidbrowserhelper.trusted.LauncherActivity" android:exported="true" android:label="SUSTER">
+            <meta-data android:name="android.support.customtabs.trusted.DEFAULT_URL" android:value="${webUrl}" />
+            <meta-data android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR" android:resource="@color/navy" />
+            <meta-data android:name="android.support.customtabs.trusted.SPLASH_IMAGE_DRAWABLE" android:resource="@drawable/splash" />
+            <meta-data android:name="android.support.customtabs.trusted.SPLASH_SCREEN_BACKGROUND_COLOR" android:resource="@color/navy" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="${webHost}" android:pathPrefix="${webPath}" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

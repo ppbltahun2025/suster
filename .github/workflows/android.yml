@@ -1,0 +1,19 @@
+name: Bangun APK Android
+on:
+  push: { branches: [main], paths: ['android/**', '.github/workflows/android.yml'] }
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.13' }
+      - run: gradle assembleDebug --no-daemon
+        working-directory: android
+      - run: mv android/app/build/outputs/apk/debug/app-debug.apk SUSTER.apk
+      - run: gh release view android >/dev/null 2>&1 && gh release upload android SUSTER.apk --clobber || gh release create android SUSTER.apk --title "SUSTER untuk Android" --notes "Unduh SUSTER.apk lalu pasang di HP Android yang memiliki Chrome."
+        env: { GH_TOKEN: '${{ github.token }}' }
