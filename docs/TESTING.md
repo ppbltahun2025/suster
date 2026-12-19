@@ -4,7 +4,7 @@
 
 | No | Skenario | Simulasi | Google asli |
 |---|---|---|---|
-| 1 | Login Google | Lulus | Belum |
+| 1 | Login Google | Lulus | Lulus, 19 Desember 2026 |
 | 2, 3, 4 | Buat kegiatan, hubungkan spreadsheet, deteksi header | Lulus | Belum |
 | 5, 6, 20 | Dua kegiatan dengan kolom berbeda, ganti spreadsheet | Lulus | Belum |
 | 7, 8 | Kategori foto dan format tag | Lulus | Belum |
@@ -19,4 +19,4 @@
 
 Di luar daftar: foto saat offline terkirim setelah online, dan aplikasi terbuka tanpa server. Mode Drive petugas hanya diuji di sisi backend.
 
-Versi online, 19 Desember 2026: `setup` selesai di akun SUSTER, backend menjawab dan menolak token palsu, tombol login Google tampil di web, dan APK berhasil dibangun. Login sungguhan belum dicoba.
+Versi online, 19 Desember 2026: `setup` selesai di akun SUSTER, backend menjawab dan menolak token palsu, tombol login Google tampil di web, dan APK berhasil dibangun. Login Super Admin dengan akun Google asli berhasil menurut pengguna.
