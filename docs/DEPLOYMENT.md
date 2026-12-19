@@ -16,7 +16,7 @@ Buka proyek di editor Apps Script, pilih fungsi `setup`, tekan **Run**, dan setu
 ## 2. GitHub Pages
 
 1. Buat repository `suster` dan push branch `main`.
-2. Di **Settings > Pages**, pilih sumber **GitHub Actions**.
+2. Push ke `main`. Workflow menjalankan tes, lalu menerbitkan folder `web/` ke branch `gh-pages`. Bila halaman belum aktif, di **Settings > Pages** pilih **Deploy from a branch**, branch `gh-pages`, folder `/ (root)`.
 3. Jalankan ulang workflow **Uji dan terbitkan web**.
 
 GitHub Pages pada akun gratis membutuhkan repository publik. Repository ini tidak berisi rahasia.
