@@ -18,7 +18,7 @@ Admin membagikan spreadsheet sebagai Editor ke akun SUSTER. Spreadsheet dan foto
 4. Pada **Authorized JavaScript origins**, isi `https://NAMA.github.io` tanpa nama repository dan tanpa garis miring. Tambahkan `http://localhost:4173` bila ingin mencoba lokal.
 5. **Authorized redirect URI** tidak diperlukan karena login memakai jendela popup.
 6. Salin client ID ke `.env`. Client secret tidak dipakai, jadi jangan disimpan di mana pun.
-7. Di **Audience**, tekan **Publish app** supaya semua petugas bisa login. Izin login dasar tidak memerlukan verifikasi Google.
+7. Di **Branding**, isi alamat beranda dan `privasi.html`, karena tombol berikutnya terkunci tanpa keduanya. Lalu di **Audience**, tekan **Publish app** supaya semua petugas bisa login. Izin login dasar tidak memerlukan verifikasi Google.
 
 ## Bila memakai mode Drive petugas
 

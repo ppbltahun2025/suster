@@ -18,3 +18,5 @@
 | 19 | Tampilan 375 px dan 1280 px | Lulus | Belum di HP |
 
 Di luar daftar: foto saat offline terkirim setelah online, dan aplikasi terbuka tanpa server. Mode Drive petugas hanya diuji di sisi backend.
+
+Versi online, 19 Desember 2026: `setup` selesai di akun SUSTER, backend menjawab dan menolak token palsu, tombol login Google tampil di web, dan APK berhasil dibangun. Login sungguhan belum dicoba.
